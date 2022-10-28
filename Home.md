@@ -1,6 +1,6 @@
 Welcome to the Coffee-Shop wiki!
 ## Документация проекта
-1. [Полное описание проекта](https://github.com/Notkokk/Coffee-Shop/wiki/Заполненный-шаблон-проекта)
+1. [Полное описание проекта](https://github.com/Notkokk/Coffee-Shop/wiki/Полное-описание-проекта)
 2. [IDEF0 диаграммы ролей](https://github.com/Notkokk/Coffee-Shop/wiki/IDEF0-диаграммы-ролей)
 3. [Разработка дизайна подсистемы](https://github.com/Notkokk/Coffee-Shop/wiki/Разработка-дизайна-подсистемы)
 4. [Описание приложения](https://github.com/Notkokk/Coffee-Shop/wiki/Описание-приложения)
