@@ -6,4 +6,4 @@ Welcome to the Coffee-Shop wiki!
 4. [Описание приложения]()
 5. [Тестирование]()
 6. [Руководство пользователя]()
-7. [Отчет по автоматизации](https://github.com/Notkokk/Coffee-Shop/wiki/Оценка-трудозатрат)
+7. [Отчет по автоматизации](https://github.com/Notkokk/Coffee-Shop/wiki/Отчет-по-автоматизации)
