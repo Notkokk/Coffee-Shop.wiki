@@ -5,5 +5,5 @@ Welcome to the Coffee-Shop wiki!
 3. [Разработка дизайна подсистемы](https://github.com/Notkokk/Coffee-Shop/wiki/Разработка-дизайна-подсистемы)
 4. [Описание приложения](https://github.com/Notkokk/Coffee-Shop/wiki/Описание-приложения)
 5. [Тестирование](https://github.com/Notkokk/Coffee-Shop/wiki/Тестирование)
-6. [Руководство пользователя]()
+6. [Руководство пользователя](https://github.com/Notkokk/Coffee-Shop/wiki/Руководство-пользователя)
 7. [Отчет по автоматизации](https://github.com/Notkokk/Coffee-Shop/wiki/Отчет-по-автоматизации)
