@@ -12,5 +12,14 @@
  *  ## ER-диаграмма потоков:
 ![](https://sun9-west.userapi.com/sun9-9/s/v1/ig2/0Ui4xr4R3_ENaIKVY-hdEfqiTnp0ln1mBPiH6hzw316cR2nudrJtWRaswi4r-0j9ljvgUML6O9sUn-BcmJVcYiun.jpg?size=961x296&quality=96&type=album)
 
- *  ##ER-диаграмма ролей:
+ *  ## ER-диаграмма ролей:
 ![](https://sun9-west.userapi.com/sun9-65/s/v1/ig2/zn5u9NglhYoArerpNK5g8rZ_JLX2NN8uvagsspXCz6fwt5G5cTnskXeqU-HIxyPn5_JFO49Ft9lfQ7MD8WSoIYlp.jpg?size=408x210&quality=96&type=album)
+
+ *  ## ER-диаграмма модулей:
+![](https://sun9-west.userapi.com/sun9-70/s/v1/ig2/cfkAOuHBSc7GX1LeJJRXHRb1_Rfq5uB4fsvPaIfl94lReAsrcHnHrmWfh6OZjq9cw5tR8Xtz64rig8Q9VCZ-MvDR.jpg?size=496x210&quality=96&type=album)
+
+***
+
+# Диаграмма последовательности (Sequence Diagram)
+>  **Диаграмма последовательности (Sequence Diagram)** — диаграмма, предназначенная для представления взаимодействия между элементами модели программной системы в терминологии линий жизни и сообщений между ними.
+ Диаграмма последовательности для системы автоматизации работы кассира:
