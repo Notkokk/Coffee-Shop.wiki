@@ -42,3 +42,18 @@
 
 
 
+
+@startuml
+skinparam monochrome true
+actor "Кассир" as user
+participant "ПО" as PO
+database "База данных" as BD
+user -> PO: Занесение информации о заказе клиента
+activate PO
+PO-> BD: Запрос на формирование информации о заказе
+activate BD
+BD-> PO: Успешное сохранение данных
+PO-> user : Отображение полученной информации о сформированном заказе
+deactivate BD
+deactivate PO
+@enduml
