@@ -4,3 +4,6 @@
 ДВИ для системы автоматизации работы кассира:
 
 ![image](https://sun9-west.userapi.com/sun9-72/s/v1/ig2/J6g9ZDMr_98O5UjEaQ0_qqLDFSXwr2Bdq4bX6sEgVPp4BElZiBOWmHFhMnRC0inmvnhcz2LhWYcwxN1gmKcZn8-U.jpg?size=639x292&quality=96&type=album)
+
+***
+
