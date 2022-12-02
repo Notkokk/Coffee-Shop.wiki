@@ -9,5 +9,5 @@
 ### Диаграммы классов (Class Diagram)
 > **Диаграмма классов (Class Diagram)** - диаграмма, предназначенная для представления модели
 статической структуры программной системы в терминологии классов объектно-ориентированного программирования.
- * # ER-диаграмма потоков:
+ *  ER-диаграмма потоков:
 ![](https://sun9-west.userapi.com/sun9-9/s/v1/ig2/0Ui4xr4R3_ENaIKVY-hdEfqiTnp0ln1mBPiH6hzw316cR2nudrJtWRaswi4r-0j9ljvgUML6O9sUn-BcmJVcYiun.jpg?size=961x296&quality=96&type=album)
