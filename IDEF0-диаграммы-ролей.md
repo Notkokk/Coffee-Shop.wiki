@@ -34,3 +34,4 @@
 
 ## Мастер и Владелец продукта
 
+https://sun9-east.userapi.com/sun9-58/s/v1/ig2/tZGjZBvVlJoMz24TQ3HNsYOD7qugFPcwNInZMKFVGBX3ODVhetZUddmYjsnq0C1PuZAvpwJfiL7NiWVXJQ7-TWvG.jpg?size=1314x935&quality=96&type=album
