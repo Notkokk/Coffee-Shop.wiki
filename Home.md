@@ -6,3 +6,4 @@
 ### 5. [Тестирование](https://github.com/Notkokk/Coffee-Shop/wiki/Тестирование)
 ### 6. [Руководство пользователя](https://github.com/Notkokk/Coffee-Shop/wiki/Руководство-пользователя)
 ### 7. [Отчет по автоматизации](https://github.com/Notkokk/Coffee-Shop/wiki/Отчет-по-автоматизации)
+### 8. [Диаграммы UML]()
