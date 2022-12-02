@@ -7,4 +7,4 @@
 ### 6. [Тестирование](https://github.com/Notkokk/Coffee-Shop/wiki/Тестирование)
 ### 7. [Руководство пользователя](https://github.com/Notkokk/Coffee-Shop/wiki/Руководство-пользователя)
 ### 8. [Отчет по автоматизации](https://github.com/Notkokk/Coffee-Shop/wiki/Отчет-по-автоматизации)
-### 9. [Презентация проекта]()
+### 9. [Презентация проекта](https://github.com/Notkokk/Coffee-Shop/wiki/Презентация-проекта)
