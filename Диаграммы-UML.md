@@ -35,7 +35,7 @@
 
 [Мачинскайте Агне](https://github.com/AgneMachinskaite/PIS/wiki/Мачинскайте-Агне-ИДБ-19-06.Проектирование-информационных-систем)
 
-[Веселов Илья](https://github.com/yananoku/PIS/wiki)
+[Веселов Илья](https://github.com/yananoku/PIS/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B-UML-%D0%B4%D0%BB%D1%8F-%D0%92%D0%9A%D0%A0)
 
 [Коньков Антон]()
 
